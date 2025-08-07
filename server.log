@@ -1,0 +1,824 @@
+> Ready on http://localhost:3000
+> Student Schedule App is running!
+> Open your browser to http://localhost:3000
+(node:42037) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+ ✓ Compiled /middleware in 192ms (207 modules)
+ ✓ Compiled / in 442ms (605 modules)
+ GET / 200 in 675ms
+ ✓ Compiled /favicon.ico in 70ms (402 modules)
+ GET /favicon.ico 200 in 135ms
+ ○ Compiling /auth/signin ...
+ ✓ Compiled /auth/signin in 547ms (739 modules)
+ GET /auth/signin?callbackUrl=%2Fschedule%2Fupload 200 in 622ms
+ GET /auth/signin?callbackUrl=%2Fschedule%2Fupload 200 in 8ms
+ ✓ Compiled /api/auth/[...nextauth] in 359ms (964 modules)
+ GET /api/auth/providers 200 in 804ms
+ GET /api/auth/csrf 200 in 4ms
+ POST /api/auth/signin/google 200 in 123ms
+ GET /auth/signin?callbackUrl=%2Fschedule%2Fupload 200 in 86ms
+ GET / 200 in 123ms
+ GET /api/auth/providers 200 in 19ms
+ GET /api/auth/csrf 200 in 3ms
+ POST /api/auth/callback/credentials 401 in 10ms
+ GET /api/auth/providers 200 in 13ms
+ GET /api/auth/csrf 200 in 4ms
+ POST /api/auth/callback/credentials 401 in 4ms
+ GET /api/auth/providers 200 in 5ms
+ GET /api/auth/csrf 200 in 4ms
+ POST /api/auth/callback/credentials 401 in 4ms
+ GET /api/auth/providers 200 in 9ms
+ GET /api/auth/csrf 200 in 9ms
+ POST /api/auth/callback/credentials 401 in 4ms
+ GET /api/auth/providers 200 in 3ms
+ GET /api/auth/csrf 200 in 4ms
+ POST /api/auth/callback/credentials 401 in 3ms
+ GET /api/auth/providers 200 in 3ms
+ GET /api/auth/csrf 200 in 3ms
+ POST /api/auth/callback/credentials 401 in 3ms
+ ✓ Compiled /auth/signup in 210ms (957 modules)
+ GET /auth/signup 200 in 280ms
+ ✓ Compiled /api/auth/register in 109ms (971 modules)
+ POST /api/auth/register 200 in 249ms
+ GET /api/auth/providers 200 in 26ms
+ GET /api/auth/csrf 200 in 2ms
+ POST /api/auth/callback/credentials 200 in 61ms
+ ✓ Compiled /_not-found in 234ms (990 modules)
+ GET /dashboard 404 in 270ms
+ GET /dashboard 404 in 16ms
+ GET / 200 in 21ms
+ GET /dashboard 404 in 36ms
+ GET /dashboard 404 in 39ms
+ GET /dashboard 404 in 22ms
+ ✓ Compiled /schedule/upload in 433ms (782 modules)
+ GET /schedule/upload 200 in 507ms
+ ✓ Compiled in 53ms (321 modules)
+ GET /dashboard 404 in 9ms
+ GET /dashboard 404 in 33ms
+ ✓ Compiled in 109ms (989 modules)
+ ○ Compiling /api/schedule/parse ...
+ ⚠ ./lib/ocr/index.ts
+export 'ParsedSchedule' (reexported as 'ParsedSchedule') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+
+./lib/ocr/index.ts
+export 'ParsedClass' (reexported as 'ParsedClass') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+[Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ ⨯ uncaughtException: [Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ ⨯ uncaughtException:  [Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ ⚠ ./lib/ocr/index.ts
+export 'ParsedSchedule' (reexported as 'ParsedSchedule') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+
+./lib/ocr/index.ts
+export 'ParsedClass' (reexported as 'ParsedClass') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+ ⚠ ./lib/ocr/index.ts
+export 'ParsedSchedule' (reexported as 'ParsedSchedule') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+
+./lib/ocr/index.ts
+export 'ParsedClass' (reexported as 'ParsedClass') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+ GET /dashboard 200 in 293ms
+ GET /dashboard 200 in 5ms
+ ⚠ ./lib/ocr/index.ts
+export 'ParsedSchedule' (reexported as 'ParsedSchedule') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+
+./lib/ocr/index.ts
+export 'ParsedClass' (reexported as 'ParsedClass') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./lib/ocr/index.ts
+export 'ParsedSchedule' (reexported as 'ParsedSchedule') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+
+./lib/ocr/index.ts
+export 'ParsedClass' (reexported as 'ParsedClass') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+ GET /dashboard 200 in 416ms
+ GET /dashboard 200 in 30ms
+ ⚠ ./lib/ocr/index.ts
+export 'ParsedSchedule' (reexported as 'ParsedSchedule') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+
+./lib/ocr/index.ts
+export 'ParsedClass' (reexported as 'ParsedClass') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+ ⚠ ./lib/ocr/index.ts
+export 'ParsedSchedule' (reexported as 'ParsedSchedule') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+
+./lib/ocr/index.ts
+export 'ParsedClass' (reexported as 'ParsedClass') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+ ⚠ ./lib/ocr/index.ts
+export 'ParsedSchedule' (reexported as 'ParsedSchedule') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+
+./lib/ocr/index.ts
+export 'ParsedClass' (reexported as 'ParsedClass') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+ ⚠ ./lib/ocr/index.ts
+export 'ParsedSchedule' (reexported as 'ParsedSchedule') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+
+./lib/ocr/index.ts
+export 'ParsedClass' (reexported as 'ParsedClass') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+ GET /favicon.ico 200 in 365ms
+ GET /api/auth/session 200 in 399ms
+ ⚠ ./lib/ocr/index.ts
+export 'ParsedSchedule' (reexported as 'ParsedSchedule') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+
+./lib/ocr/index.ts
+export 'ParsedClass' (reexported as 'ParsedClass') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+ ⚠ ./lib/ocr/index.ts
+export 'ParsedSchedule' (reexported as 'ParsedSchedule') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+
+./lib/ocr/index.ts
+export 'ParsedClass' (reexported as 'ParsedClass') was not found in './tesseract-service' (possible exports: TesseractOCRService)
+
+Import trace for requested module:
+./lib/ocr/index.ts
+./app/api/schedule/parse/route.ts
+ GET /schedule/upload 200 in 339ms
+[Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ ⨯ uncaughtException: [Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ ⨯ uncaughtException:  [Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ GET /api/auth/session 200 in 53ms
+ ✓ Compiled /schedule/upload in 298ms (1457 modules)
+ GET /schedule/upload 200 in 23ms
+ GET /api/auth/session 200 in 40ms
+ GET /auth/signin?callbackUrl=%2Fdashboard 200 in 130ms
+ GET /favicon.ico 200 in 11ms
+ GET /api/auth/session 200 in 18ms
+ ✓ Compiled in 76ms (325 modules)
+ GET /auth/signin?callbackUrl=%2Fdashboard 200 in 50ms
+ GET /schedule/upload 200 in 51ms
+ GET /api/auth/session 200 in 14ms
+ GET /api/auth/session 200 in 14ms
+ ✓ Compiled in 49ms (325 modules)
+ GET /schedule/upload 200 in 8ms
+ ✓ Compiled in 186ms (1066 modules)
+ GET /schedule/upload 200 in 40ms
+ ✓ Compiled in 603ms (1066 modules)
+ GET /schedule/upload 200 in 18ms
+ ✓ Compiled in 127ms (1052 modules)
+ GET /schedule/upload 200 in 61ms
+ GET /dashboard 200 in 74ms
+ GET /api/auth/session 200 in 38ms
+ GET /api/auth/session 200 in 3ms
+ ✓ Compiled in 172ms (1052 modules)
+ GET /dashboard 200 in 35ms
+ GET /schedule/upload 200 in 36ms
+ GET /api/auth/session 200 in 83ms
+ GET /api/auth/session 200 in 4ms
+ GET /schedule/upload 200 in 13ms
+ ✓ Compiled /api/schedule/parse in 164ms (779 modules)
+Processing schedule image: WhatsApp Image 2025-07-31 at 13.08.23.jpeg 173750
+[Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ ⨯ uncaughtException: [Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ ⨯ uncaughtException:  [Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ GET /schedule/upload 200 in 24ms
+ GET /schedule/upload 200 in 5ms
+ POST /api/schedule/parse 200 in 274506ms
+ GET /api/auth/session 200 in 23ms
+ GET /api/auth/session 200 in 4ms
+ POST /api/schedule/parse 200 in 209649ms
+ GET /api/auth/session 200 in 13ms
+ GET /dashboard 200 in 60ms
+ GET /api/auth/session 200 in 6ms
+ GET /api/auth/session 200 in 5ms
+ ✓ Compiled /_not-found in 356ms (1095 modules)
+ GET /schedules 404 in 372ms
+ GET /schedules 404 in 30ms
+ GET /api/auth/session 200 in 16ms
+ GET /api/auth/session 200 in 3ms
+ GET /dashboard 200 in 31ms
+ GET /api/auth/session 200 in 8ms
+ GET /bell-schedules 404 in 9ms
+ GET /bell-schedules 404 in 14ms
+ GET /api/auth/session 200 in 5ms
+ GET /api/auth/session 200 in 3ms
+ GET /dashboard 200 in 22ms
+ GET /api/auth/session 200 in 6ms
+ GET /api/auth/session 200 in 11ms
+ GET /api/auth/session 200 in 67ms
+ GET /api/auth/session 200 in 6ms
+ ✓ Compiled in 115ms (329 modules)
+ GET /schedule/upload 200 in 21ms
+ GET /dashboard 200 in 22ms
+ GET /api/auth/session 200 in 30ms
+ GET /api/auth/session 200 in 7ms
+ GET /api/auth/session 200 in 8ms
+ GET /api/auth/session 200 in 5ms
+ ✓ Compiled in 192ms (1057 modules)
+ GET /schedule/upload 200 in 82ms
+ GET /dashboard 200 in 83ms
+ GET /api/auth/session 200 in 13ms
+ GET /api/auth/session 200 in 13ms
+   Reload env: .env.local
+ ✓ Compiled in 188ms (1245 modules)
+ GET /schedule/upload 200 in 31ms
+ GET /api/auth/session 200 in 25ms
+ GET /api/auth/session 200 in 29ms
+ ✓ Compiled in 124ms (325 modules)
+ GET /schedule/upload 200 in 9ms
+ ✓ Compiled in 64ms (325 modules)
+ GET /schedule/upload 200 in 9ms
+ ✓ Compiled in 41ms (325 modules)
+ GET /schedule/upload 200 in 7ms
+ GET /api/auth/session 200 in 15ms
+ GET /api/auth/session 200 in 20ms
+ GET /api/auth/session 200 in 63ms
+ GET /schedule/upload 200 in 93ms
+ GET /api/auth/session 200 in 6ms
+ GET /api/auth/session 200 in 3ms
+ ✓ Compiled /api/schedule/parse in 228ms (781 modules)
+Processing schedule image: WhatsApp Image 2025-07-31 at 13.08.23.jpeg 173750
+ GET /schedule/upload 200 in 20ms
+ GET /schedule/upload 200 in 5ms
+Schedule processing completed in 302ms using ai-detection
+ POST /api/schedule/parse 200 in 597ms
+ POST /api/schedule/parse 200 in 209650ms
+Processing schedule image: WhatsApp Image 2025-07-31 at 13.08.23.jpeg 173750
+Schedule processing completed in 301ms using ai-detection
+ POST /api/schedule/parse 200 in 319ms
+ GET /api/auth/session 200 in 33ms
+ ✓ Compiled in 140ms (325 modules)
+ GET /schedule/upload 200 in 19ms
+   Reload env: .env.local
+ ✓ Compiled in 156ms (1245 modules)
+ GET /schedule/upload 200 in 62ms
+ GET /api/auth/session 200 in 25ms
+ ✓ Compiled /api/schedule/save in 281ms (1053 modules)
+Error saving schedule: Error [PrismaClientValidationError]: 
+Invalid `prisma.schedule.create()` invocation:
+
+{
+  data: {
+    userId: "cmdymssc00000otfpew8ez6ev",
+    term: "Summer 2025",
+    startDate: new Date("2025-01-15T08:00:00.000Z"),
+    endDate: new Date("2025-06-15T07:00:00.000Z"),
+    uploadedFile: "WhatsApp Image 2025-07-31 at 13.08.23.jpeg",
+    parsedData: {
+      schoolName: "Central High School",
+      term: "Summer 2025",
+      classes: [
+        {
+          period: 1,
+          className: "Computer Science",
+          teacherName: "Mrs. Williams",
+          roomNumber: "S117"
+        },
+        {
+          period: 2,
+          className: "English Literature",
+          teacherName: "Dr. Brown",
+          roomNumber: "E127"
+        },
+        {
+          period: 3,
+          className: "Computer Science",
+          teacherName: "Mrs. Williams",
+          roomNumber: "S135"
+        },
+        {
+          period: 4,
+          className: "US History",
+          teacherName: "Ms. Taylor",
+          roomNumber: "H147"
+        },
+        {
+          period: 5,
+          className: "World History",
+          teacherName: "Ms. Smith",
+          roomNumber: "H155"
+        },
+        {
+          period: 6,
+          className: "Art",
+          teacherName: "Dr. Thomas",
+          roomNumber: "A162"
+        },
+        {
+          period: 7,
+          className: "Music",
+          teacherName: "Mrs. Brown",
+          roomNumber: "A171"
+        }
+      ],
+      rawText: "AI-detected schedule from WhatsApp Image 2025-07-31 at 13.08.23.jpeg",
+      metadata: {
+        processingTime: 301,
+        processingMethod: "ai-detection",
+        fileName: "WhatsApp Image 2025-07-31 at 13.08.23.jpeg",
+        fileSize: 173750,
+        classCount: 7
+      }
+    },
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    classes: {
+      create: [
+        {
+          periodNumber: 1,
+          className: "Computer Science",
+          teacherName: "Mrs. Williams",
+          roomNumber: "S117"
+        },
+        {
+          periodNumber: 2,
+          className: "English Literature",
+          teacherName: "Dr. Brown",
+          roomNumber: "E127"
+        },
+        {
+          periodNumber: 3,
+          className: "Computer Science",
+          teacherName: "Mrs. Williams",
+          roomNumber: "S135"
+        },
+        {
+          periodNumber: 4,
+          className: "US History",
+          teacherName: "Ms. Taylor",
+          roomNumber: "H147"
+        },
+        {
+          periodNumber: 5,
+          className: "World History",
+          teacherName: "Ms. Smith",
+          roomNumber: "H155"
+        },
+        {
+          periodNumber: 6,
+          className: "Art",
+          teacherName: "Dr. Thomas",
+          roomNumber: "A162"
+        },
+        {
+          periodNumber: 7,
+          className: "Music",
+          teacherName: "Mrs. Brown",
+          roomNumber: "A171"
+        }
+      ]
+    }
+  },
+  include: {
+    classes: true
+  }
+}
+
+Argument `parsedData`: Invalid value provided. Expected String or Null, provided Object.
+    at async POST (webpack-internal:///(rsc)/./app/api/schedule/save/route.ts:80:26)
+    at async Server.<anonymous> (server.js:17:7) {
+  clientVersion: '6.13.0'
+}
+ POST /api/schedule/save 500 in 384ms
+Error saving schedule: Error [PrismaClientValidationError]: 
+Invalid `prisma.schedule.create()` invocation:
+
+{
+  data: {
+    userId: "cmdymssc00000otfpew8ez6ev",
+    term: "Summer 2025",
+    startDate: new Date("2025-01-15T08:00:00.000Z"),
+    endDate: new Date("2025-06-15T07:00:00.000Z"),
+    uploadedFile: "WhatsApp Image 2025-07-31 at 13.08.23.jpeg",
+    parsedData: {
+      schoolName: "Central High School",
+      term: "Summer 2025",
+      classes: [
+        {
+          period: 1,
+          className: "Computer Science",
+          teacherName: "Mrs. Williams",
+          roomNumber: "S117"
+        },
+        {
+          period: 2,
+          className: "English Literature",
+          teacherName: "Dr. Brown",
+          roomNumber: "E127"
+        },
+        {
+          period: 3,
+          className: "Computer Science",
+          teacherName: "Mrs. Williams",
+          roomNumber: "S135"
+        },
+        {
+          period: 4,
+          className: "US History",
+          teacherName: "Ms. Taylor",
+          roomNumber: "H147"
+        },
+        {
+          period: 5,
+          className: "World History",
+          teacherName: "Ms. Smith",
+          roomNumber: "H155"
+        },
+        {
+          period: 6,
+          className: "Art",
+          teacherName: "Dr. Thomas",
+          roomNumber: "A162"
+        },
+        {
+          period: 7,
+          className: "Music",
+          teacherName: "Mrs. Brown",
+          roomNumber: "A171"
+        }
+      ],
+      rawText: "AI-detected schedule from WhatsApp Image 2025-07-31 at 13.08.23.jpeg",
+      metadata: {
+        processingTime: 301,
+        processingMethod: "ai-detection",
+        fileName: "WhatsApp Image 2025-07-31 at 13.08.23.jpeg",
+        fileSize: 173750,
+        classCount: 7
+      }
+    },
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    classes: {
+      create: [
+        {
+          periodNumber: 1,
+          className: "Computer Science",
+          teacherName: "Mrs. Williams",
+          roomNumber: "S117"
+        },
+        {
+          periodNumber: 2,
+          className: "English Literature",
+          teacherName: "Dr. Brown",
+          roomNumber: "E127"
+        },
+        {
+          periodNumber: 3,
+          className: "Computer Science",
+          teacherName: "Mrs. Williams",
+          roomNumber: "S135"
+        },
+        {
+          periodNumber: 4,
+          className: "US History",
+          teacherName: "Ms. Taylor",
+          roomNumber: "H147"
+        },
+        {
+          periodNumber: 5,
+          className: "World History",
+          teacherName: "Ms. Smith",
+          roomNumber: "H155"
+        },
+        {
+          periodNumber: 6,
+          className: "Art",
+          teacherName: "Dr. Thomas",
+          roomNumber: "A162"
+        },
+        {
+          periodNumber: 7,
+          className: "Music",
+          teacherName: "Mrs. Brown",
+          roomNumber: "A171"
+        }
+      ]
+    }
+  },
+  include: {
+    classes: true
+  }
+}
+
+Argument `parsedData`: Invalid value provided. Expected String or Null, provided Object.
+    at async POST (webpack-internal:///(rsc)/./app/api/schedule/save/route.ts:80:26)
+    at async Server.<anonymous> (server.js:17:7) {
+  clientVersion: '6.13.0'
+}
+ POST /api/schedule/save 500 in 8ms
+ ✓ Compiled in 46ms (325 modules)
+ GET /schedule/upload 200 in 27ms
+Error saving schedule: Error [PrismaClientValidationError]: 
+Invalid `prisma.schedule.create()` invocation:
+
+{
+  data: {
+    userId: "cmdymssc00000otfpew8ez6ev",
+    term: "Summer 2025",
+    startDate: new Date("2025-01-15T08:00:00.000Z"),
+    endDate: new Date("2025-06-15T07:00:00.000Z"),
+    uploadedFile: "WhatsApp Image 2025-07-31 at 13.08.23.jpeg",
+    parsedData: {
+      schoolName: "Central High School",
+      term: "Summer 2025",
+      classes: [
+        {
+          period: 1,
+          className: "Computer Science",
+          teacherName: "Mrs. Williams",
+          roomNumber: "S117"
+        },
+        {
+          period: 2,
+          className: "English Literature",
+          teacherName: "Dr. Brown",
+          roomNumber: "E127"
+        },
+        {
+          period: 3,
+          className: "Computer Science",
+          teacherName: "Mrs. Williams",
+          roomNumber: "S135"
+        },
+        {
+          period: 4,
+          className: "US History",
+          teacherName: "Ms. Taylor",
+          roomNumber: "H147"
+        },
+        {
+          period: 5,
+          className: "World History",
+          teacherName: "Ms. Smith",
+          roomNumber: "H155"
+        },
+        {
+          period: 6,
+          className: "Art",
+          teacherName: "Dr. Thomas",
+          roomNumber: "A162"
+        },
+        {
+          period: 7,
+          className: "Music",
+          teacherName: "Mrs. Brown",
+          roomNumber: "A171"
+        }
+      ],
+      rawText: "AI-detected schedule from WhatsApp Image 2025-07-31 at 13.08.23.jpeg",
+      metadata: {
+        processingTime: 301,
+        processingMethod: "ai-detection",
+        fileName: "WhatsApp Image 2025-07-31 at 13.08.23.jpeg",
+        fileSize: 173750,
+        classCount: 7
+      }
+    },
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    classes: {
+      create: [
+        {
+          periodNumber: 1,
+          className: "Computer Science",
+          teacherName: "Mrs. Williams",
+          roomNumber: "S117"
+        },
+        {
+          periodNumber: 2,
+          className: "English Literature",
+          teacherName: "Dr. Brown",
+          roomNumber: "E127"
+        },
+        {
+          periodNumber: 3,
+          className: "Computer Science",
+          teacherName: "Mrs. Williams",
+          roomNumber: "S135"
+        },
+        {
+          periodNumber: 4,
+          className: "US History",
+          teacherName: "Ms. Taylor",
+          roomNumber: "H147"
+        },
+        {
+          periodNumber: 5,
+          className: "World History",
+          teacherName: "Ms. Smith",
+          roomNumber: "H155"
+        },
+        {
+          periodNumber: 6,
+          className: "Art",
+          teacherName: "Dr. Thomas",
+          roomNumber: "A162"
+        },
+        {
+          periodNumber: 7,
+          className: "Music",
+          teacherName: "Mrs. Brown",
+          roomNumber: "A171"
+        }
+      ]
+    }
+  },
+  include: {
+    classes: true
+  }
+}
+
+Argument `parsedData`: Invalid value provided. Expected String or Null, provided Object.
+    at async POST (webpack-internal:///(rsc)/./app/api/schedule/save/route.ts:80:26)
+    at async Server.<anonymous> (server.js:17:7) {
+  clientVersion: '6.13.0'
+}
+ POST /api/schedule/save 500 in 27ms
+ ✓ Compiled in 222ms (1067 modules)
+ GET /schedule/upload 200 in 24ms
+ ✓ Compiled in 182ms (1067 modules)
+ GET /schedule/upload 200 in 24ms
+ GET /api/auth/session 200 in 44ms
+ GET /schedule/upload 200 in 96ms
+ GET /api/auth/session 200 in 9ms
+ GET /api/auth/session 200 in 4ms
+ ✓ Compiled /api/schedule/parse in 174ms (779 modules)
+Processing schedule image: WhatsApp Image 2025-07-31 at 13.08.23.jpeg 173750
+Using real OCR to read your schedule
+Starting OCR processing for: WhatsApp Image 2025-07-31 at 13.08.23.jpeg
+ GET /schedule/upload 200 in 9ms
+[Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ ⨯ uncaughtException: [Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ ⨯ uncaughtException:  [Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ POST /api/schedule/parse 200 in 137051ms
+ GET /api/auth/session 200 in 86ms
+Processing schedule image: WhatsApp Image 2025-07-31 at 13.08.23.jpeg 173750
+Using real OCR to read your schedule
+Starting OCR processing for: WhatsApp Image 2025-07-31 at 13.08.23.jpeg
+[Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ ⨯ uncaughtException: [Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ ⨯ uncaughtException:  [Error: Cannot find module '/Applications/Student Ai/student-schedule-app/student-schedule-app/.next/worker-script/node/index.js'] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: []
+}
+ GET /api/auth/session 200 in 24ms
+ GET /api/auth/session 200 in 41ms
+ POST /api/schedule/parse 200 in 290280ms
+ GET /api/auth/session 200 in 90ms
+ ✓ Compiled in 621ms (811 modules)
+ ✓ Compiled in 165ms (325 modules)
+ ✓ Compiled in 77ms (325 modules)
+ ✓ Compiled in 89ms (325 modules)
+ ✓ Compiled in 47ms (325 modules)
+ ✓ Compiled in 47ms (325 modules)
+ ✓ Compiled in 40ms (325 modules)
+ ✓ Compiled in 42ms (325 modules)
+ ✓ Compiled in 40ms (325 modules)
+ ✓ Compiled in 41ms (325 modules)
+ ✓ Compiled in 40ms (325 modules)
+ ✓ Compiled in 396ms (811 modules)
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 785ms (727 modules)
+ GET /api/auth/session 200 in 1035ms
+ GET /api/auth/session 200 in 14ms
+ GET /api/auth/session 200 in 49ms
+ GET / 200 in 607ms
+ GET /api/auth/session 200 in 23ms
+ GET / 200 in 148ms
+ GET /api/auth/session 200 in 17ms
+ GET /api/auth/session 200 in 12ms
+ GET /schedule/upload 200 in 423ms
+ GET /api/auth/session 200 in 37ms
+ GET / 200 in 258ms
+ GET / 200 in 111ms
+ ○ Compiling /api/auth/[...nextauth] ...
+ ✓ Compiled /api/auth/[...nextauth] in 745ms (503 modules)
+ ✓ Compiled (741 modules)
+ GET /favicon.ico 200 in 1170ms
+ GET /api/auth/session 200 in 1169ms
+ GET /auth/signin?callbackUrl=%2Fschedule%2Fupload 200 in 38ms
+ GET /api/auth/providers 200 in 15ms
+ GET /api/auth/csrf 200 in 8ms
+ POST /api/auth/callback/credentials 401 in 87ms
+ GET /auth/signup 200 in 32ms
+ ✓ Compiled /api/auth/register in 331ms (743 modules)
+ POST /api/auth/register 409 in 355ms
+ GET /auth/signin 200 in 49ms
+ GET /api/auth/providers 200 in 48ms
+ GET /api/auth/csrf 200 in 5ms
+ POST /api/auth/callback/credentials 401 in 68ms
+ GET /api/auth/providers 200 in 25ms
+ GET /api/auth/csrf 200 in 7ms
+ POST /api/auth/callback/credentials 401 in 78ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 524ms (1057 modules)
+ GET /auth/forgot-password 404 in 547ms
+ GET /auth/forgot-password 404 in 105ms
+ GET /api/auth/session 200 in 9ms

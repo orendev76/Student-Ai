@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Server Connection</title>
+</head>
+<body>
+    <h1>Testing Server Connection</h1>
+    <p>Checking if the server is accessible...</p>
+    <div id="status"></div>
+    
+    <script>
+        const statusDiv = document.getElementById('status');
+        
+        // Test localhost:3000
+        fetch('http://localhost:3000')
+            .then(response => {
+                statusDiv.innerHTML = `
+                    <h2 style="color: green;">✓ Server is running!</h2>
+                    <p>Status: ${response.status}</p>
+                    <p><a href="http://localhost:3000" target="_blank">Click here to open the app</a></p>
+                `;
+            })
+            .catch(error => {
+                statusDiv.innerHTML = `
+                    <h2 style="color: red;">✗ Cannot connect to server</h2>
+                    <p>Error: ${error.message}</p>
+                    <p>Make sure the server is running with: npm run dev</p>
+                `;
+            });
+    </script>
+</body>
+</html>
